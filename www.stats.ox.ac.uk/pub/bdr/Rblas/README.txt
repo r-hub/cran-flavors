@@ -23,6 +23,13 @@ setenv LD_LIBRARY_PATH $MKL_LIB_PATH
 setenv MKL "-L$MKL_LIB_PATH -lmkl_gf_lp64 -lmkl_core -lmkl_sequential"
 ~/R/svn/R-devel/configure -C --with-blas="$MKL" --with-lapack --enable-lto=R
 
+NB: The Intel MKL checks showed reduced accuracy with 2026.2.0 (than 2026.1.0).
+NB2: The code MKL executes does depend on the precise CPU.
+Check runs up to 2026-11-27 used Intel Xeon CPU E5-2690 v4 CPUs.  
+Check runs from 2026-11-30 used an AMD EPYC 9455: it seems MKL
+disables the use of AVX-512 instructions on non-Intel CPUs.
+
+
 OpenBLAS:
 (<https://en.wikipedia.org/wiki/OpenBLAS>)
 Serial OpenBLAS using the Fedora shared libraries (currently version 0.3.29).
