@@ -73,8 +73,8 @@ pandoc is their binary arm64 Mac build, currently 3.14 (and updated often).
 
 Java is 25.0.5 from https://adoptium.net
 
-JAGS is a binary install from 
-https://sourceforge.net/projects/mcmc-jags/files/JAGS/4.x/Mac%20OS%20X/
+JAGS is a binary install from
+https://sourceforge.net/projects/mcmc-jags/files/JAGS/5.x/macOS/
 
 ghoatscript is 10.06.0 from MacTeX 2026, which provides the TeX
 installation.

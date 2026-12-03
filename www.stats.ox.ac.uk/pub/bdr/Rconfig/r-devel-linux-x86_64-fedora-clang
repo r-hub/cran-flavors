@@ -2,7 +2,7 @@
 
 R-devel
 x86_64 Fedora 44 Linux
-clang 23.1.6 (C, C++), flang 23.1.6 (Fortran)
+clang 23.1.7 (C, C++), flang 23.1.7 (Fortran)
 Timezone Europe/London
 Locale en_GB.UTF-8, LC_COLLATE=C
 
@@ -44,7 +44,7 @@ Fedora 44 defaults to Tcl/Tk 9.
 
 Java 25 is used.
 
-pandoc 3.13 from pandoc's binary distribution is used: Fedora's 3.7.0.2
+pandoc 3.14 from pandoc's binary distribution is used: Fedora's 3.7.0.2
 is too old.
 
 ghostscript is 10.06.0 from Fedora.
@@ -52,7 +52,7 @@ ghostscript is 10.06.0 from Fedora.
 V8 was installed using the static library it makes available via
 the environment variable DOWNLOAD_STATIC_LIBV8=1.
 
-JAGS-4.3.2 was installed from source.
+JAGS-5.0.2 was installed from source.
 
 TkTable 2.12 was installed from source.
 

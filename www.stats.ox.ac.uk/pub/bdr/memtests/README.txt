@@ -41,7 +41,7 @@ setenv R_DONT_USE_TK true
 ## fortify is said to be broken with sanitizers: https://discourse.llvm.org/t/asan-fortify-source/81056
 so is no longer used.]
 [2024-12-23: selected revdeps are installed with ASAN, so results reflect
-buffere overflows etc in those revdeps.]
+buffer overflows etc in those revdeps.]
 
 clang-UBSAN:
 Using clang 23 built with libc++/libc++abi as the default C++ library,
@@ -81,7 +81,7 @@ LTO_OPT=-flto
 ]
 
 [2024-12-23: selected revdeps are installed with ASAN/UBSAN, so results reflect
-buffere overflows etc in those revdeps.]
+buffer overflows etc in those revdeps.]
 
 Added -Wno-stringop-truncation following
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=108939
