@@ -39,4 +39,4 @@ Archived: CovRegRF LTRCforests RFpredInterval SlaPMEG apLCMS
 SurfaceMesh vecvec
 pander terra
 
-gtools heaven iglm restfulr: in system socket headers.
+RQuantLib gtools heaven iglm restfulr: in system socket headers.
