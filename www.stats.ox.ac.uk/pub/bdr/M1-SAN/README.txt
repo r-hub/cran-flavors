@@ -22,7 +22,7 @@ Per-package notes
 
 Also x86_64 Linux: 
 
-Alignment: vecvec
+Alignment: fdaPDE vecvec
   Those which are 0x000000000001 are likely attempts to access an
   element of a 0-lemgth R vector.
 
@@ -32,11 +32,11 @@ Alignment: vecvec
   'src' must be a non-NULL and valid pointer, but the C, C++ and POSIX
   standards do not seem to.
 
-Archived: CovRegRF LTRCforests RFpredInterval SlaPMEG apLCMS
-  bayestransmission mninred spRFA usqa
+Archived: CovRegRF LTRCforests RFpredInterval SlaPMEG SurfaceMesh
+  apLCMS bayestransmission mninred spRFA usqa
 
 (reported)
-SurfaceMesh vecvec
+fdaPDE mori vecvec
 pander terra
 
-RQuantLib gtools heaven iglm restfulr: in system socket headers.
+RQuantLib gtools iglm restfulr: in system socket headers.
