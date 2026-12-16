@@ -2,7 +2,7 @@
 
 R-devel
 x86_64 Fedora 44 Linux
-clang 23.1.7 (C, C++), flang 23.1.7 (Fortran)
+clang 23.1.8 (C, C++), flang 23.1.8 (Fortran)
 Timezone Europe/London
 Locale en_GB.UTF-8, LC_COLLATE=C
 
