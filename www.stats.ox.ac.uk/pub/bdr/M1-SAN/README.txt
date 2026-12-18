@@ -36,7 +36,7 @@ Archived: CovRegRF LTRCforests RFpredInterval SlaPMEG SurfaceMesh
   apLCMS bayestransmission mninred spRFA usqa
 
 (reported)
-fdaPDE mori vecvec
+fastplyr fdaPDE mori randompack talib vecvec
 pander terra
 
 RQuantLib gtools iglm restfulr: in system socket headers.
