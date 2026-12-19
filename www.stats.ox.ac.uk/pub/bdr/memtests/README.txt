@@ -3,6 +3,9 @@ Tests of memory access errors, on x86_64 Linux
 
 (Currently using Fedora 44.)
 
+These checks cover all packages with compiled code.  However, parts using Rust
+cannot be compiled against the sanitizers nor valgrind.
+
 There is a directory for each package with a 00check.log file documenting the
 package version and the version of R used.  For {gcc,clang}-ASAN this may
 also report errors, including from examples.
@@ -15,7 +18,7 @@ versions of the compilers.
 
 clang-ASAN
 Using clang 23 built with libc++/libc++abi as the default C++ library,
-and flang 23 as the Fortran compiler. Note that the latter does
+and flang 23 as the Fortran compiler.  Note that the latter does
 not yet support sanitizers.
 [For a version built to default to libstdc++ (as shipped by Debian/Ubuntu),
 add -stdlib=libc++ to the CXX line and install the libc++-dev package.]
