@@ -20,9 +20,9 @@ setenv UBSAN_OPTIONS 'print_stacktrace=1'
 Per-package notes
 -----------------
 
-Also x86_64 Linux: 
+Also x86_64 Linux: UniversalShrink pippy
 
-Alignment: fdaPDE vecvec
+Alignment: fdaPDE xgboost
   Those which are 0x000000000001 are likely attempts to access an
   element of a 0-lemgth R vector.
 
@@ -36,7 +36,6 @@ Archived: CovRegRF LTRCforests RFpredInterval SlaPMEG SurfaceMesh
   apLCMS bayestransmission mninred spRFA usqa
 
 (reported)
-fastplyr fdaPDE mori randompack talib vecvec
-pander terra
+UniversalShrink bsts fastplyr fdaPDE jdv mori rstanarm talib pander terra xgboost
 
 RQuantLib gtools iglm restfulr: in system socket headers.
