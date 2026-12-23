@@ -38,4 +38,4 @@ Archived: CovRegRF LTRCforests RFpredInterval SlaPMEG SurfaceMesh
 (reported)
 UniversalShrink bsts fastplyr fdaPDE jdv mori rstanarm talib pander terra xgboost
 
-RQuantLib gtools iglm restfulr: in system socket headers.
+gtools iglm restfulr: in system socket headers.
