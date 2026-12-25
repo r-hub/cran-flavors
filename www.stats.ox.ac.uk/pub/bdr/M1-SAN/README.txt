@@ -22,7 +22,7 @@ Per-package notes
 
 Also x86_64 Linux: UniversalShrink pippy
 
-Alignment: fdaPDE xgboost
+Alignment: fastplyr fdaPDE xgboost
   Those which are 0x000000000001 are likely attempts to access an
   element of a 0-lemgth R vector.
 
